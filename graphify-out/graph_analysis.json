@@ -1,0 +1,28 @@
+{
+  "communities": {
+    "0": [
+      "page",
+      "page_carrierpage",
+      "page_page",
+      "page_strategypage",
+      "page_webshoppage"
+    ],
+    "1": [
+      "layout",
+      "layout_rootlayout"
+    ]
+  },
+  "cohesion": {
+    "0": 0.4,
+    "1": 1.0
+  },
+  "gods": [],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "no_signal",
+      "question": null,
+      "why": "Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges."
+    }
+  ]
+}

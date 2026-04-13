@@ -1,0 +1,126 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "layout.js",
+      "file_type": "code",
+      "source_file": "app\\layout.js",
+      "source_location": "L1",
+      "id": "layout",
+      "community": 1
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "app\\layout.js",
+      "source_location": "L49",
+      "id": "layout_rootlayout",
+      "community": 1
+    },
+    {
+      "label": "page.js",
+      "file_type": "code",
+      "source_file": "app\\webshop\\page.js",
+      "source_location": "L1",
+      "id": "page",
+      "community": 0
+    },
+    {
+      "label": "Page()",
+      "file_type": "code",
+      "source_file": "app\\page.js",
+      "source_location": "L92",
+      "id": "page_page",
+      "community": 0
+    },
+    {
+      "label": "CarrierPage()",
+      "file_type": "code",
+      "source_file": "app\\carrier\\page.js",
+      "source_location": "L43",
+      "id": "page_carrierpage",
+      "community": 0
+    },
+    {
+      "label": "StrategyPage()",
+      "file_type": "code",
+      "source_file": "app\\strategy\\page.js",
+      "source_location": "L43",
+      "id": "page_strategypage",
+      "community": 0
+    },
+    {
+      "label": "WebshopPage()",
+      "file_type": "code",
+      "source_file": "app\\webshop\\page.js",
+      "source_location": "L10",
+      "id": "page_webshoppage",
+      "community": 0
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\layout.js",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_src": "layout",
+      "_tgt": "layout_rootlayout",
+      "source": "layout",
+      "target": "layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\page.js",
+      "source_location": "L92",
+      "weight": 1.0,
+      "_src": "page",
+      "_tgt": "page_page",
+      "source": "page",
+      "target": "page_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\carrier\\page.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_src": "page",
+      "_tgt": "page_carrierpage",
+      "source": "page",
+      "target": "page_carrierpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\strategy\\page.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_src": "page",
+      "_tgt": "page_strategypage",
+      "source": "page",
+      "target": "page_strategypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\webshop\\page.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "page",
+      "_tgt": "page_webshoppage",
+      "source": "page",
+      "target": "page_webshoppage",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
