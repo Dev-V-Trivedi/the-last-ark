@@ -78,7 +78,7 @@ const fleet = [
 
 const webshopUrl = 'https://wepay.sgamez.com/';
 const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.strategy.pubgsurvivalbattleshipmmo';
-const appStoreSearchUrl = 'https://apps.apple.com/us/search?term=The%20Last%20Ark%20Survive%20the%20Sea';
+const appStoreSearchUrl = 'https://apps.apple.com/us/app/battle-warship-naval-empire/id1253782937';
 
 const shots = [
   { label: 'Tactical Map Interface', image: img4_1 },
